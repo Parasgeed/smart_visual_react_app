@@ -1,45 +1,46 @@
 # Smart Aid - Accessibility Application
 
 ## Overview
-Smart Aid is an accessibility-focused React web application originally designed as a React Native app. It has been successfully converted to run on the web using modern React and React Router for navigation.
+Smart Aid is an accessibility-focused React Native application built with Expo. The app provides accessibility features including text capture, read-aloud functionality, and configurable settings for smart glasses and gesture scanning.
 
 ## Recent Changes
 - **Date**: September 19, 2025
-- **Status**: Successfully imported and configured for Replit environment
-- **Conversion**: Migrated from React Native to React web app
+- **Status**: Successfully converted to Expo React Native application
+- **Conversion**: Migrated from React web app back to React Native using Expo
 - **Features**: 
   - Welcome screen with branding
   - Home screen with accessibility features (Capture Text, Read Aloud, Settings)
   - Settings screen with toggles for smart glasses and gesture scanning
 
 ## Project Architecture
-- **Frontend Framework**: React 18.2.0 with React Router DOM for navigation
-- **Build System**: Webpack 5 with Babel for JavaScript/JSX compilation
-- **Styling**: CSS modules with responsive design
-- **Development Server**: Webpack Dev Server on port 5000 (configured for Replit proxy)
-- **Production Build**: Webpack production build served via http-server
+- **Framework**: React Native with Expo SDK 51.0.0
+- **Navigation**: React Navigation 6 with Stack Navigator
+- **Styling**: React Native StyleSheet with proper mobile-first design
+- **Development Server**: Expo Metro bundler on port 5000
+- **Platform Support**: iOS, Android, and Web (via React Native Web)
 
 ## User Preferences
-- User requested conversion from React Native to web-compatible format
+- User requested conversion to Expo React Native for mobile app development
 - Maintained original app functionality and visual design
 - Configured for accessibility features as per original design
+- Supports cross-platform development (iOS, Android, Web)
 
 ## Deployment Configuration
-- **Development**: `npm run dev` serves on 0.0.0.0:5000 with hot reload
-- **Production**: Uses autoscale deployment with webpack build + http-server
-- **Build Command**: `npm run build`
-- **Start Command**: Serves static files from dist/ folder
+- **Development**: `expo start` with Metro bundler on port 5000
+- **Web Preview**: Runs React Native Web for browser testing
+- **Mobile Testing**: QR code scanning with Expo Go app
+- **Production**: Uses EAS Build for app store deployment
 
 ## Key Files
-- `src/App.js`: Main React application with routing
-- `src/App.css`: Application styling 
-- `webpack.config.js`: Build configuration with proxy support
-- `package.json`: Dependencies and scripts
-- `public/index.html`: HTML template
+- `App.js`: Main React Native application with navigation
+- `app.json`: Expo configuration and app metadata
+- `package.json`: Dependencies and Expo scripts
+- `assets/`: App icons and splash screens
 
 ## Development Workflow
 The application runs successfully in the Replit environment with:
-1. Hot module replacement for development
-2. Proper host configuration (0.0.0.0) for Replit proxy
-3. React Router navigation between Welcome, Home, and Settings screens
-4. Responsive CSS styling matching original design intent
+1. Expo Metro bundler for fast refresh
+2. React Navigation for screen transitions
+3. Cross-platform support (Web preview in Replit, mobile via Expo Go)
+4. React Native StyleSheet for consistent mobile styling
+5. Proper gesture handling for navigation
