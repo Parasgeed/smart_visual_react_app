@@ -16,15 +16,15 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "workflow.run"
-args = "Smart Aid Frontend"
+args = "Expo Development"
 
 [[workflows.workflow]]
-name = "Smart Aid Frontend"
+name = "Expo Development"
 author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "npm run dev"
+args = "npx expo start --web --port 5000"
 waitForPort = 5000
 
 [workflows.workflow.metadata]
@@ -35,7 +35,7 @@ localPort = 5000
 externalPort = 80
 
 [[ports]]
-localPort = 34639
+localPort = 36467
 externalPort = 3000
 
 [deployment]
